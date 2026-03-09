@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Netflix Access Freedom</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- 1. ENCABEZADO: SOLO EL LOGO DE NETFLIX -->
+    <header class="logo-header">
+      <div class="logo">
+        <i class="fab fa-netflix"></i>
+        <span>NETFLIX</span>
+      </div>
+    </header>
+
+    <!-- 2. NUEVO ENCABEZADO: TÍTULO "ACCESS FREEDOM" CENTRADO -->
+    <header class="access-freedom-header">
+      <div class="extension-title-info">
+        <h1>Access Freedom</h1>
+        <div class="version-badge">v7.1</div>      </div>
+    </header>
+
+    <!-- 4. CONTENIDO PRINCIPAL (EL RESTO) -->
+    <main class="main-content">
+      <div class="input-section">
+        <div class="input-wrapper">
+          <i class="fas fa-key input-icon"></i>
+          <input type="text" id="full-code-input" placeholder="Pega tu código ID aquí" autocomplete="off">
+          <button id="paste-button" class="paste-button" title="Pegar desde el portapapeles">
+            <i class="fas fa-paste"></i>
+          </button>
+        </div>
+        <button id="restore-session" class="main-button">
+          <i class="fas fa-play button-icon"></i>
+          <span>Acceder a Netflix</span>
+          <div class="button-ripple"></div>
+        </button>
+      </div>
+
+      <div class="code-status-section">
+        <div class="code-status-card">
+          <div class="status-header">
+            <i class="fas fa-clock status-icon"></i>
+            <span id="code-status-text">Estado del Código</span>
+          </div>
+          <div id="code-expiry-text">Introduce un código para ver su estado</div>
+        </div>
+      </div>
+
+      <div class="status-section">
+        <div id="status-display" class="status-display inactive">
+          <i class="fas fa-shield-alt status-icon"></i>
+          <span id="status-text">Sin sesión activa</span>
+        </div>
+      </div>
+    </main>
+
+    <!-- Contenedor de notificaciones -->
+    <div id="notification-container"></div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
